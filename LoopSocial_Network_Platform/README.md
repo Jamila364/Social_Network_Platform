@@ -165,14 +165,4 @@ The frontend opens an authenticated Socket.IO connection using the user's JWT. E
 - **Uploads fail:** use a supported image/video type smaller than 12 MB.
 - **Live status is offline:** confirm backend is running and the frontend Socket.IO URL points to it. Re-login after changing JWT settings.
 
-## Screenshots for assignment submission
 
-Capture genuine screenshots after running the project:
-1. Registration/login screen.
-2. Home feed with a created post.
-3. Image/video post and playback/display.
-4. Like and comment interaction.
-5. Discover people and friend request.
-6. Accepted friend request / friends list.
-7. Notifications updating in real time (two accounts/browser sessions).
-8. Profile editor and privacy settings.
