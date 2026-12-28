@@ -1,0 +1,31 @@
+LOOPSOCIAL — TASK 4
+
+IMPORTANT: This is a FULL-STACK app. Do not open index.html directly.
+You need Node.js and a running MongoDB local server OR MongoDB Atlas.
+
+1) Open the extracted LoopSocial_Network_Platform folder in VS Code.
+
+2) BACKEND (Terminal 1):
+   cd backend
+   npm install
+   Copy-Item .env.example .env       (PowerShell)
+   OR: copy .env.example .env        (CMD)
+   Open backend/.env and:
+      - Set MONGODB_URI to your local MongoDB or Atlas connection string.
+      - Replace JWT_SECRET with a long random secret.
+   Start:
+   npm run dev
+   Check: http://localhost:5000/api/health
+
+3) FRONTEND (Terminal 2):
+   cd frontend
+   npm install
+   npm run dev
+   Open the localhost URL printed by Vite (normally http://localhost:5173).
+
+4) Create two separate accounts (use another browser/incognito window for the second account).
+   Search for the other account, send a friend request, then accept it from the other account.
+   Try posts, photo/video uploads, likes, comments, notifications, and privacy settings.
+
+Keep both terminals running while using the app. The frontend requires the backend and MongoDB.
+See README.md for complete documentation and API details.
